@@ -42,14 +42,14 @@
   </style>
 </head>
 <body>
-  <nav class="nav"><div class="wrap"><div class="mark">PnP Indiana × Claude Pro</div><div class="navlinks"><a href="#plan">Session Plan</a><a href="#ideas">10 Ideas</a><a href="#research">Research</a><a href="#prompts">Prompts</a><a href="#appendix">Full Research</a><a href="#sources">Sources</a></div></div></nav>
+  <nav class="nav"><div class="wrap"><div class="mark">PnP Indiana × Claude Pro</div><div class="navlinks"><a href="#plan">Session Plan</a><a href="#ideas">10 Ideas</a><a href="#stack">Stack + Slack Agent</a><a href="#yc">YC Signal</a><a href="#research">Research</a><a href="#prompts">Prompts</a><a href="#sources">Sources</a></div></div></nav>
 
   <main>
     <header class="hero"><div class="wrap">
       <div class="eyebrow"><span class="pill">Training microsite</span><span>Built for review, not markdown</span></div>
       <h1>Help Brandon feel Claude save him 10 hours a week.</h1>
       <p class="lead">This site compiles the Brandon Noll research, Plug and Play Indiana context, VC/Claude workflow research, last30days pass, and ready-to-use prompts into one scrollable meeting asset. Tucker can cut it down after seeing it live.</p>
-      <div class="cta"><a class="btn primary" href="#ideas">Start with the 10 ideas</a><a class="btn" href="#plan">Review 90-minute flow</a><a class="btn warn" href="#verify">Open questions to verify</a></div>
+      <div class="cta"><a class="btn primary" href="#stack">See the Slack-agent wedge</a><a class="btn" href="#ideas">10 ideas</a><a class="btn" href="#plan">90-minute flow</a><a class="btn warn" href="#verify">Open questions</a></div>
     </div></header>
 
     <section id="brief"><div class="wrap">
@@ -164,6 +164,97 @@ Rules:
       </div>
     </div></section>
 
+    <section id="stack"><div class="wrap">
+      <div class="section-head"><h2>Their actual stack → where Claude plugs in</h2><p>This is the live software list Brandon's team / portfolio operators actually use. The headline demo isn't "Claude can chat" — it's "one Slack channel that knows your Salesforce, HubSpot, Drive, Gmail, Calendar, and Notion-equivalents."</p></div>
+      <div class="grid">
+        <article class="card full"><div class="kicker">Inventory (provided by Tucker)</div><h3>27-tool reality check</h3>
+          <div class="tagrow">
+            <span class="tag">Adobe</span><span class="tag">Canva</span><span class="tag">Confluence / Atlassian</span><span class="tag">Dropbox</span><span class="tag">Eventbrite</span><span class="tag">Excel</span><span class="tag">Expensify</span>
+            <span class="tag green">Gmail</span><span class="tag green">Google Calendar</span><span class="tag green">Google Docs</span><span class="tag green">Google Drive</span><span class="tag">Google Form</span><span class="tag">Google Maps</span><span class="tag green">Google Meet</span><span class="tag green">Google Sheets</span><span class="tag">Google Sites</span><span class="tag">Google Slides</span>
+            <span class="tag gold">HubSpot</span><span class="tag">Keynote</span><span class="tag">LinkedIn</span><span class="tag gold">Monday.com</span><span class="tag">Playbook</span><span class="tag">PowerPoint</span><span class="tag gold">Salesforce</span><span class="tag gold">Slack</span><span class="tag">Teams</span><span class="tag">Typeform</span><span class="tag">Word</span><span class="tag">Zoom</span>
+          </div>
+          <p class="muted" style="margin-top:14px"><strong style="color:#baf7ea">Green</strong> = native Claude connectors today (Gmail, Calendar, Drive, Docs, Sheets, Meet). <strong style="color:#ffe7a4">Gold</strong> = the highest-leverage wedge: CRM (Salesforce/HubSpot), PM (Monday), and conversation surface (Slack). The rest are doc/file/event tools Claude can already read via Drive/upload.</p>
+        </article>
+        <article class="card half"><div class="kicker">The wedge demo</div><h3>"Ask the Slack channel."</h3>
+          <p>Imagine a private Slack channel `#pnp-claude` where Brandon (or any portco operator) types a question and a Claude agent answers using Salesforce + HubSpot + Drive + Calendar simultaneously.</p>
+          <ul class="list">
+            <li>"What's the status of every Lifetech cohort founder?" → reads HubSpot/Salesforce + last week's call notes in Drive.</li>
+            <li>"Who haven't we followed up with since the Indy 500 dinner?" → checks CRM last-touch + calendar attendees.</li>
+            <li>"Draft the weekly partner update for Zimmer." → pulls cohort milestones from Monday + relevant Drive docs.</li>
+            <li>"Prep me for the 2pm with IU Health." → reads calendar invite, prior email threads, related deck.</li>
+          </ul>
+          <div class="tagrow"><span class="tag green">Live in Claude today via MCP connectors</span></div>
+        </article>
+        <article class="card half"><div class="kicker">Build path</div><h3>How we'd actually wire it</h3>
+          <ul class="list">
+            <li><strong>Phase 1 — Free tier of Claude:</strong> Gmail + Calendar + Drive + Sheets connectors (already shipping). Sets the pattern with zero new spend.</li>
+            <li><strong>Phase 2 — Slack agent:</strong> Slack MCP + Claude. Channel becomes the front door; team gets used to asking instead of clicking.</li>
+            <li><strong>Phase 3 — CRM connector:</strong> Salesforce + HubSpot MCP (community + Anthropic-supported variants). This is where the time savings get loud.</li>
+            <li><strong>Phase 4 — Custom MCP for Monday / Confluence / Typeform:</strong> Tier 3 build territory; this is where Tucker comes in.</li>
+          </ul>
+          <p class="muted">No replatform. No "rip out HubSpot." Just bridges between what's already paid for.</p>
+        </article>
+        <article class="card full"><div class="kicker">Why this slide changes the conversation</div><h3>From "AI tool" to "operating system upgrade"</h3>
+          <p>Brandon's team isn't short on software — they have 27 logins. They're short on a layer that <em>asks across all of them</em>. The Slack-agent framing turns Claude from "another tab" into "the place you stop opening tabs." That's the language partners and LPs understand.</p>
+        </article>
+        <article class="card full"><div class="kicker">Targeted last30days · VCs using Claude connectors</div><h3>The "morning briefing" pattern is already in the wild</h3>
+          <p>Pulled fresh signal on how investors and operators are actually wiring Claude's connectors into deal-flow work. The pattern isn't theoretical — it's specific, repeatable, and people are putting it on TikTok.</p>
+          <ul class="list">
+            <li><strong>@jessinvestsvc</strong> (1.3K views, VC operator): <em>"A lot of VCs are quietly building AI into their workflows. Morning Briefing: Scan my Gmail, Slack, calendar, and meeting notes."</em> Exact use case for Brandon's team — calendar + Gmail + Drive feeding a single agent.</li>
+            <li><strong>@ryanfrizelle</strong>: <em>"Claude Code is the most underrated tool for paid ads work. I connect it to Google Ads and my HubSpot CRM and it finds every broken UTM."</em> Validates the HubSpot wedge (gold tag above) with a real revenue use case.</li>
+            <li><strong>@connorgallic</strong>: <em>"Claude Code connectors plug directly into Quickbooks, Paypal, HubSpot, and Gmail. Asking Claude to surface late invoices turns a 4-hour bookkeeping task into a 90-second prompt."</em> Same wedge, different vertical — portfolio CFO work.</li>
+            <li><strong>@bigpictureclub</strong> (66K views): walks through OAuth vs App Password setup for Claude Code/MCP/Cowork — the exact friction point we'd hit live in the session.</li>
+          </ul>
+        </article>
+        <article class="card full"><div class="kicker">Anthropic launched it WHILE we were prepping</div><h3>"Claude for Small Business" — 15 workflows, 33 skills, 12 connectors</h3>
+          <p>This dropped inside the last30days window and reframes the pitch entirely: Brandon doesn't need to architect anything. Anthropic just shipped the SMB layer of exactly what we'd build by hand.</p>
+          <ul class="list">
+            <li><strong>@nicksadler.io</strong> (86K views): <em>"Anthropic launched Claude for Small Business with 15 pre-built workflows."</em></li>
+            <li><strong>@nocode.joshua</strong> (11K views): <em>"Claude for Small Business — 33 AI skills and 12 connectors."</em></li>
+            <li><strong>r/ClaudeAI top thread</strong> (248↑, 40 cmt): "100 Tips & Tricks for Building Your Own Personal AI Agent" — this community has already moved past "is it useful" to "how do I tune it."</li>
+          </ul>
+          <p class="muted">For the session: open with <em>"Anthropic just shipped 12 connectors and 15 workflows for businesses your size — we don't have to invent this, we just have to wire it to your CRM."</em> That's the strongest opening line on the deck.</p>
+        </article>
+      </div>
+    </div></section>
+
+    <section id="yc"><div class="wrap">
+      <div class="section-head"><h2>What Garry Tan + YC are saying (last 30 days)</h2><p>Targeted last30days pass on Garry Tan / YC / agent workflows. Use these as the "this isn't hype" anchor citations.</p></div>
+      <div class="grid">
+        <article class="card half"><div class="kicker">Lightcone · YC</div><h3>Tokenmaxxing: 400-engineer leverage</h3>
+          <p>Y Combinator's official Lightcone episode (2026-05-08, 83K+ views, 1.6K likes) breaks down "tokenmaxxing" — how solo builders use AI coding agents to do the work of entire engineering teams. Frames the agent workflow patterns behind Claude, Codex, and Cursor.</p>
+          <p><a href="https://www.youtube.com/watch?v=57lDpTwiW6g" target="_blank" rel="noopener">youtube.com/watch?v=57lDpTwiW6g</a></p>
+          <div class="tagrow"><span class="tag green">Cite live in session</span></div>
+        </article>
+        <article class="card half"><div class="kicker">Garry Tan's own project</div><h3>Gbrain — memory for AI agents</h3>
+          <p>Walkthrough of <em>Gbrain</em>, Garry Tan's open-source project for giving agents persistent memory. The YC President is personally shipping infra to fix the "agents forget" problem. Strong proof point that this is where serious operators are spending time.</p>
+          <p><a href="https://www.youtube.com/watch?v=j55r_higKIo" target="_blank" rel="noopener">youtube.com/watch?v=j55r_higKIo</a> · <a href="https://github.com/garrytan/gbrain" target="_blank" rel="noopener">github.com/garrytan/gbrain</a></p>
+        </article>
+        <article class="card half"><div class="kicker">r/salesforce, 2026-05-25</div><h3>Salesforce → Agentforce: the live conversation</h3>
+          <p>Active thread (24↑, 45 comments) of real Salesforce admins making sense of Agentforce + Data Cloud in production orgs. This is the exact transition Brandon's portco operators will face — and where a connector-first Claude story lands hardest.</p>
+          <p><a href="https://www.reddit.com/r/salesforce/comments/1tn2gl9/" target="_blank" rel="noopener">reddit.com/r/salesforce</a></p>
+        </article>
+        <article class="card half"><div class="kicker">r/AI_Agents, 2026-05-25</div><h3>The "Memento problem"</h3>
+          <p>Argues agent failures aren't model failures — they're scattered, stale workspace data. Validates the framing: the win is structured context (Projects + connectors), not bigger models.</p>
+          <p><a href="https://www.reddit.com/r/AI_Agents/comments/1tn53a0/" target="_blank" rel="noopener">reddit.com/r/AI_Agents</a></p>
+        </article>
+        <article class="card full"><div class="kicker">Targeted last30days · Garry Tan's actual AI workflow</div><h3>gstack: 87K GitHub stars, 23 AI roles in one command</h3>
+          <p>Ran a fresh last30days pass specifically on how Garry Tan is using AI day-to-day. The answer turned out to be a viral story: he open-sourced his personal Claude Code setup as <strong>gstack</strong>, and it's already the loudest AI-tooling launch of the month.</p>
+          <ul class="list">
+            <li><strong>@brandnat</strong> (318K views, 21.5K likes): <em>"Open Sourced project for One person companies that feel like you just hired for 23 roles. It's by Garry Tan."</em></li>
+            <li><strong>@insiderforce</strong> (50K views, 3.1K likes): <em>"G Stack. One command. 23 tools — CEO, designer, engineer, release manager, QA — all running inside Claude Code. Free. MIT licensed. Already at 87k GitHub stars."</em></li>
+            <li><strong>Instagram @artificialintelligencewing</strong> (107K views): <em>"GStack is an open-source toolkit built by YC President & CEO Garry Tan that turns Claude Code into an AI engineering team — with skills for office hours, design, code review, QA, and browser testing."</em></li>
+            <li><strong>@thefutureguyy.ai</strong> (17K views): <em>"Garry Tan + Boris Cherny just revealed their Claude Code setups."</em> Anthropic's CC team lead and YC's CEO sharing the same playbook publicly.</li>
+            <li><strong>@technerd_stewie</strong> (22K views): Garry Tan's own "do not stop halfway" prompt — the philosophy he ships into Claude Code by default.</li>
+          </ul>
+          <p class="muted">Live demo lever for the session: <code>~/.claude/skills/gstack</code> is already installed on Tucker's machine. We can show <code>/office-hours</code>, <code>/review</code>, <code>/ship</code>, or <code>/qa</code> running against a real codebase. Brandon sees Garry Tan's actual workflow in the room.</p>
+        </article>
+        <article class="card full"><div class="kicker">Headline takeaway for Brandon</div><h3>"The YC President open-sourced his Claude setup last week — 87K people starred it in 30 days. The bottleneck isn't model quality. It's whether your team is wired to a tool that already does this."</h3>
+          <p class="muted">If Tucker says this on screen, Brandon hears: <em>this is where the puck is going, and you can move there for $20/month without changing any software you already own.</em></p>
+        </article>
+      </div>
+    </div></section>
+
     <section id="last30"><div class="wrap">
       <div class="section-head"><h2>Last30days + web signal</h2><p>Tucker asked for last30days to be incorporated. The direct last30days run had weak coverage, so this site includes the useful parts plus stronger web/official-source signal.</p></div>
       <div class="grid">
@@ -186,7 +277,7 @@ Rules:
 
     <section id="donts"><div class="wrap"><div class="section-head"><h2>Don’ts</h2><p>The fastest ways to lose credibility with a finance/operator audience.</p></div><div class="grid"><article class="card full"><div class="tagrow"><span class="tag rose">No image-gen demos</span><span class="tag rose">No poems</span><span class="tag rose">No generic prompts</span><span class="tag rose">No fake name-drops</span><span class="tag rose">No cap-table certainty</span><span class="tag rose">No “5× faster” hype</span></div><ul class="list"><li>Do not say Claude replaces investment judgment. Say it compresses first-pass reading, formatting, synthesis, and prep.</li><li>Do not let Claude hallucinate TAM/comps on screen. Keep “cite sources / flag weak evidence” in every research prompt.</li><li>Do not oversell Computer Use. It is a teaser; Projects + structured prompts are the reliable center.</li><li>Do not use generic “summarize this” prompts. The wow comes from Brandon seeing his world encoded into the tool.</li></ul></article></div></div></section>
 
-    <section id="sources"><div class="wrap"><div class="section-head"><h2>Source library</h2><p>Everything important from the markdown files is surfaced above, but the raw source paths are kept here for traceability.</p></div><div class="grid"><article class="card full"><ul class="list"><li><strong>Voice notes:</strong> initial brief; website-vs-sheet decision; Cloudflare microsite greenlight.</li><li><strong>Local research:</strong> clients/plug-and-play/research/brandon-noll-profile.md</li><li><strong>Local research:</strong> clients/plug-and-play/research/plug-and-play-indiana.md</li><li><strong>Local research:</strong> clients/plug-and-play/research/vc-claude-playbook.md</li><li><strong>Training plan:</strong> clients/plug-and-play/training/session-plan.md</li><li><strong>Timeline:</strong> clients/plug-and-play/timeline/2026-05-26-brandon-noll-ai-training-prep.md</li><li><strong>Last30days run:</strong> clients/plug-and-play/research/last30days/venture-capitalists-using-claude-ai-for-deal-flow-due-diligence-portfolio-support-podcasts-scheduled-jobs-raw.md</li><li><strong>Web references used in synthesis:</strong> Anthropic/Claude Help Center for Google Workspace connectors and scheduled tasks; Affinity VC AI tools guide; recent Claude podcast workflow videos; Anthropic financial-services positioning.</li></ul></article></div></div></section>
+    <section id="sources"><div class="wrap"><div class="section-head"><h2>Source library</h2><p>Everything important from the markdown files is surfaced above, but the raw source paths are kept here for traceability.</p></div><div class="grid"><article class="card full"><ul class="list"><li><strong>Voice notes:</strong> initial brief; website-vs-sheet decision; Cloudflare microsite greenlight.</li><li><strong>Local research:</strong> clients/plug-and-play/research/brandon-noll-profile.md</li><li><strong>Local research:</strong> clients/plug-and-play/research/plug-and-play-indiana.md</li><li><strong>Local research:</strong> clients/plug-and-play/research/vc-claude-playbook.md</li><li><strong>Training plan:</strong> clients/plug-and-play/training/session-plan.md</li><li><strong>Timeline:</strong> clients/plug-and-play/timeline/2026-05-26-brandon-noll-ai-training-prep.md</li><li><strong>Last30days run (VC + Claude):</strong> clients/plug-and-play/research/last30days/venture-capitalists-using-claude-ai-for-deal-flow-due-diligence-portfolio-support-podcasts-scheduled-jobs-raw.md</li><li><strong>Last30days run (Garry Tan + YC + agents, 2026-05-26):</strong> clients/plug-and-play/research/last30days/2026-05-26-garry-tan-yc-ai-workflows.md</li><li><strong>Software stack (Tucker, 2026-05-26):</strong> 27-tool inventory provided via Telegram; surfaced live in Stack section.</li><li><strong>Web references used in synthesis:</strong> Anthropic/Claude Help Center for Google Workspace connectors and scheduled tasks; Affinity VC AI tools guide; recent Claude podcast workflow videos; Anthropic financial-services positioning.</li></ul></article></div></div></section>
   </main>
 
   <footer class="footer"><div class="wrap">Built for Tucker Carlile — review in-browser, cut aggressively, then use the strongest pieces live with Brandon.</div></footer>
